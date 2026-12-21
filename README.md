@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [IntelliJ IDEA](https://www.jetbrains.com/idea/), PyCharm, WebStorm, GoLand, RustRover and the other JetBrains IDEs, in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="IntelliJ IDEA in Knurl Poster">
-  </picture>
-</a>
+[![IntelliJ IDEA in Knurl Poster, light and dark](https://knurl-theme.github.io/jetbrains/readme.webp)](https://knurl-theme.github.io/#jetbrains)
+
+[See all four themes](https://knurl-theme.github.io/#jetbrains)
 
 ## Install
 
