@@ -1,0 +1,20 @@
+# Rebuilds from the Knurl palette when the palette changes or this repository is pushed, and releases when something changed.
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency: release
+
+permissions:
+  contents: write
+
+jobs:
+  theme:
+    uses: knurl-theme/palette/.github/workflows/theme.yml@main
+    with:
+      manifest: plugin.json
+      published: "themes src README.md LICENSE"
+      package: python3 build.py package
+      assets: knurl.jar updatePlugins.xml

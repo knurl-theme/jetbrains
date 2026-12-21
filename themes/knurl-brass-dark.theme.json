@@ -1,0 +1,92 @@
+{
+	"name": "Knurl Brass Dark",
+	"dark": true,
+	"author": "Knurl",
+	"parentTheme": "Islands Dark",
+	"editorScheme": "/themes/knurl-brass-dark.xml",
+	"colors": {
+		"gray-160": "#f5f5f5",
+		"gray-150": "#ebebeb",
+		"gray-140": "#e1e1e1",
+		"gray-130": "#d4d4d4",
+		"gray-120": "#c7c7c7",
+		"gray-110": "#bababa",
+		"gray-100": "#a1a1a1",
+		"gray-90": "#8f8f8f",
+		"gray-80": "#747474",
+		"gray-70": "#636363",
+		"gray-60": "#4c4c4c",
+		"gray-50": "#444444",
+		"gray-40": "#333333",
+		"gray-30": "#272727",
+		"gray-20": "#202020",
+		"gray-10": "#181818",
+		"blue-160": "#faf1e1",
+		"blue-150": "#faf1e1",
+		"blue-140": "#faf1e1",
+		"blue-130": "#e3c267",
+		"blue-120": "#e3c267",
+		"blue-110": "#d5a901",
+		"blue-100": "#d5a901",
+		"blue-90": "#a16812",
+		"blue-80": "#a16812",
+		"blue-70": "#985f01",
+		"blue-60": "#413319",
+		"blue-50": "#413319",
+		"blue-40": "#413319",
+		"blue-30": "#2f2511",
+		"blue-20": "#2f2511",
+		"blue-10": "#2f2511",
+		"editor-bg": "#202020",
+		"editor-text": "#d4d4d4",
+		"tool-window-bg": "#202020",
+		"text-link": "#d5a901",
+		"popup-completion-match-text": "#d5a901",
+		"accent-brand-bg": "#a16812",
+		"accent-brand-border": "#a16812",
+		"toolbar-selected-bg-active": "#a16812",
+		"toggle-on-bg": "#a16812",
+		"toggle-on-border": "#a16812",
+		"selection-bg-active": "#413319",
+		"selection-bg-active-muted": "#2f2511",
+		"tab-selected-bg-active": "#2f2511",
+		"tab-selected-border-active": "#a16812",
+		"search-match-bg": "#4f3d09",
+		"got-it-bg": "#2c2c2c",
+		"got-it-border": "#333333",
+		"got-it-text-link": "#d5a901",
+		"presentation-assistant-bg": "#2c2c2c"
+	},
+	"ui": {
+		"*": {
+			"accentColor": "#a16812",
+			"focusColor": "#a16812"
+		},
+		"Editor": {
+			"background": "#202020"
+		},
+		"EditorTabs": {
+			"underlinedBorderColor": "#a16812",
+			"inactiveUnderlinedTabBorderColor": "#666666"
+		},
+		"Button.default": {
+			"startBackground": "#a16812",
+			"endBackground": "#a16812",
+			"startBorderColor": "#a16812",
+			"endBorderColor": "#a16812",
+			"focusedBorderColor": "#a16812",
+			"foreground": "#ffffff"
+		},
+		"Link": {
+			"activeForeground": "#d5a901",
+			"hoverForeground": "#e3c267",
+			"pressedForeground": "#e3c267",
+			"visitedForeground": "#d5a901"
+		},
+		"ProgressBar": {
+			"progressColor": "#a16812",
+			"indeterminateStartColor": "#a16812",
+			"indeterminateEndColor": "#413319"
+		}
+	}
+}

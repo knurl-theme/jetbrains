@@ -1,0 +1,17 @@
+<idea-plugin>
+  <id>io.github.knurl-theme.jetbrains</id>
+  <name>Knurl Theme</name>
+  <version>{version}</version>
+  <vendor url="https://knurl-theme.github.io">Knurl</vendor>
+  <idea-version since-build="253"/>
+  <description><![CDATA[
+<p>Mid-century modernism for the working desk. A light and dark theme for JetBrains IDEs.</p>
+<p>Four themes, Poster, Brass, Enamel and Patina, each in light and dark. Each one colors the interface and the editor.
+Choose one in <b>Settings | Appearance &amp; Behavior | Appearance</b>.</p>
+<p><a href="https://github.com/knurl-theme/jetbrains">Source and install steps</a></p>
+]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+{themes}
+  </extensions>
+</idea-plugin>

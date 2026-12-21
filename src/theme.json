@@ -1,0 +1,55 @@
+{
+	"colors": {
+		"editor-bg": "{editor}",
+		"editor-text": "{text}",
+		"tool-window-bg": "{editor}",
+		"text-link": "{link}",
+		"popup-completion-match-text": "{link}",
+		"accent-brand-bg": "{fill}",
+		"accent-brand-border": "{fill}",
+		"toolbar-selected-bg-active": "{fill}",
+		"toggle-on-bg": "{fill}",
+		"toggle-on-border": "{fill}",
+		"selection-bg-active": "{selection}",
+		"selection-bg-active-muted": "{tint}",
+		"tab-selected-bg-active": "{tint}",
+		"tab-selected-border-active": "{fill}",
+		"search-match-bg": "{highlight}",
+		"got-it-bg": "{raised}",
+		"got-it-border": "{line}",
+		"got-it-text-link": "{link}",
+		"presentation-assistant-bg": "{raised}"
+	},
+	"ui": {
+		"*": {
+			"accentColor": "{fill}",
+			"focusColor": "{fill}"
+		},
+		"Editor": {
+			"background": "{editor}"
+		},
+		"EditorTabs": {
+			"underlinedBorderColor": "{fill}",
+			"inactiveUnderlinedTabBorderColor": "{guide-active}"
+		},
+		"Button.default": {
+			"startBackground": "{fill}",
+			"endBackground": "{fill}",
+			"startBorderColor": "{fill}",
+			"endBorderColor": "{fill}",
+			"focusedBorderColor": "{fill}",
+			"foreground": "{on-fill}"
+		},
+		"Link": {
+			"activeForeground": "{link}",
+			"hoverForeground": "{link-hover}",
+			"pressedForeground": "{link-hover}",
+			"visitedForeground": "{link}"
+		},
+		"ProgressBar": {
+			"progressColor": "{fill}",
+			"indeterminateStartColor": "{fill}",
+			"indeterminateEndColor": "{mark}"
+		}
+	}
+}
