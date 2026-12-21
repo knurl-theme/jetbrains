@@ -18,3 +18,24 @@ jobs:
       published: "themes src README.md LICENSE"
       package: python3 build.py package
       assets: knurl.jar updatePlugins.xml
+
+  # Publishes each release to the JetBrains Marketplace with the token in the MARKETPLACE_TOKEN secret.
+  marketplace:
+    needs: theme
+    if: needs.theme.outputs.released == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - run: gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern knurl.jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.theme.outputs.version }}
+      - run: >-
+          curl --fail-with-body --silent --show-error
+          --header "Authorization: Bearer $MARKETPLACE_TOKEN"
+          --form xmlId=io.github.knurl-theme.jetbrains
+          --form file=@knurl.jar
+          https://plugins.jetbrains.com/api/updates/upload
+        env:
+          MARKETPLACE_TOKEN: ${{ secrets.MARKETPLACE_TOKEN }}
