@@ -2,7 +2,7 @@
   <id>io.github.knurl-theme.jetbrains</id>
   <name>Knurl Theme</name>
   <version>{version}</version>
-  <vendor url="https://knurl-theme.github.io">Knurl</vendor>
+  <vendor url="https://knurl-theme.github.io" email="knurl@postwig.com">Knurl</vendor>
   <idea-version since-build="253"/>
   <description><![CDATA[
 <p>Mid-century modernism for the working desk. A light and dark theme for JetBrains IDEs.</p>
